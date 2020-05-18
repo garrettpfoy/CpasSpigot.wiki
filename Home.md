@@ -15,12 +15,20 @@ Additionally, it is advised to install [Vault](https://travis-ci.org/github/Milk
 2) Download latest version of CpasSpigot (or compile if not available)
 3) Restart server, let it load, then shut it down to edit files.
 4) In configuration, set up the necessary fields, save, and restart server (see below for in-depth tutorial)
-5) 
 
 ## Configuration
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 
-Please make sure to update tests as appropriate.
+You can view the default configuration files as well as an in-depth tutorial on each field [here](https://github.com/garrettpfoy/CpasSpigot/wiki/Configuration)
+
+## Developers
+
+Interested in hooking into CpasSpigot's MAUL component but don't want to mess around with all of the dangers of editing the plugin and breaking something? Me too, so I made an in-depth API that allows you to fetch all of the information Cpas handles and read & write to it which takes affect cross-server. You can view the documentation on API usage [here](https://github.com/garrettpfoy/CpasSpigot/wiki/API-Usage)
+
+## Command & Permissions
+
+You can view what each command does, and how to properly use it [here](https://github.com/garrettpfoy/CpasSpigot/wiki/Commands). 
+
+Similarly, you can view all the permissions CpasSpigot defines, and what each one represents [here](https://github.com/garrettpfoy/CpasSpigot/wiki/Permissions)
 
 ## License
-[MIT](https://choosealicense.com/licenses/mit/)
+[Apache 2.0](https://choosealicense.com/licenses/apache-2.0/)
