@@ -1,1 +1,0 @@
-[Config.yml](src/main/resources/config.yml "Default Configuration File")
